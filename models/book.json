@@ -1,0 +1,1 @@
+[{"id":1,"title":"Python","author":"Ziad","price":100,"in_stock":false},{"id":2,"title":"C++","author":"Ahmed","price":200,"in_stock":true},{"id":4,"title":"Embedded System","author":"Adam","price":500,"in_stock":true}]
